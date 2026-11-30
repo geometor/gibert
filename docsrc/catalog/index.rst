@@ -9,6 +9,9 @@
 :year: 2000
 :year_label: 2000–present
 :edition_year: 2026
+:kicker: Mathematical Catalog · K001–K011 · Book Codex
+:description: Inspect each cataloged cubic on its own standalone page with formal enunciation, conjugacy class, pole.
+:card_image: _static/svg/K001.svg
 
 .. _gibert-catalog:
 

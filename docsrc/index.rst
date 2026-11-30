@@ -17,45 +17,13 @@ Inspired by **Bernard Gibert**'s *Catalogue of Triangle Cubics* (CTC), this digi
 Catalog & Symbolic Toolkit
 --------------------------
 
-.. container:: home-book-hero
+.. card:: catalog/index
+   :layout: hero
+   :highlights: K001 — Neuberg Cubic <catalog/K001/index>, K002 — Thomson Cubic <catalog/K002/index>
 
-   .. container:: home-book-thumb
-
-      .. image:: _static/svg/K001.svg
-         :alt: K001 Neuberg Cubic on Reference Triangle ABC
-         :target: catalog/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Mathematical Catalog · K001–K011 · Book Codex
-
-      **Catalogue of Triangle Cubics** — Inspect each cataloged cubic on its own standalone page with formal enunciation, conjugacy class, pole and pivot centers, calibrated vector locus over a scalene reference triangle :math:`ABC`, and verified SymPy equations.
-
-      .. container:: home-actions
-
-         * :doc:`Browse the Catalog → <catalog/index>`
-         * :doc:`K001 — Neuberg Cubic → <catalog/K001/index>`
-         * :doc:`K002 — Thomson Cubic → <catalog/K002/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/svg/K002.svg
-         :alt: K002 Thomson Cubic Diagram
-         :target: demos/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Python Toolkit · CLI & Symbolic Verification
-
-      **Exact SymPy Cubic Engine** — Build and verify triangle cubics programmatically via ``geometor.gibert``, explore runnable demonstration notebooks, and inspect the structured catalog manifests and concordance registries.
-
-      .. container:: home-actions
-
-         * :doc:`Interactive Demos → <demos/index>`
-         * :doc:`Usage & CLI Guide → <usage/index>`
-         * :doc:`Python API Reference → <modules/index>`
+.. card:: demos/index
+   :layout: hero
+   :highlights: Usage & CLI Guide <usage/index>, Python API Reference <modules/index>
 
 Key Features
 ------------
