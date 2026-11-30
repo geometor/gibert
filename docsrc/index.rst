@@ -57,7 +57,7 @@ Reference & Project
 
       .. rubric:: Scholarly Apparatus
 
-      * :doc:`Bibliography <bibliography>` — Bernard Gibert's CTC archive, primary treatises, and triangle geometry references
+      * :doc:`Bibliography </bibliography/index>` — Bernard Gibert's CTC archive, primary treatises, and triangle geometry references
       * :doc:`Glossary <glossary>` — Definitions of pivotal cubics, isogonal and isotomic conjugates, and barycentric invariants
       * :doc:`Catalog Index <catalog/index>` — Complete listing of cataloged ``K``-series cubics
 
