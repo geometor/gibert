@@ -23,19 +23,39 @@
       "emblem": "https://geometor.github.io/gibert/_static/medallion.svg",
       "image_alt": "About"
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/gibert/bibliography.html",
+      "url": "https://geometor.github.io/gibert/bibliography/",
       "kicker": "GEOMETOR • gibert",
-      "description": "Bernard Gibert, Catalogue of Triangle Cubics.",
-      "description_source": "fallback",
+      "description": "Searchable record-based bibliography of primary treatises, monographs, and references cited across this archive.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/gibert/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
+        "bibliography"
+      ]
+    },
+    "bibliography/primary-work": {
+      "id": "bibliography/primary-work",
+      "docname": "bibliography/primary-work",
+      "type": "reference",
+      "title": "Catalogue of Triangle Cubics",
+      "url": "https://geometor.github.io/gibert/bibliography/primary-work.html",
+      "kicker": "GEOMETOR • gibert",
+      "description": "Bernard Gibert, Catalogue of Triangle Cubics.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/gibert/_static/medallion.svg",
+      "image_alt": "Catalogue of Triangle Cubics",
+      "facets": {
+        "author": "Bernard Gibert"
+      },
+      "bib": {
+        "citation_key": "primary_work"
+      },
+      "labels": [
         "cite-primary-work"
       ]
     },
@@ -529,8 +549,8 @@
     }
   },
   "labels": {
-    "bibliography": "bibliography",
-    "cite-primary-work": "bibliography",
+    "bibliography": "bibliography/index",
+    "cite-primary-work": "bibliography/primary-work",
     "gibert-k001": "catalog/K001/index",
     "gibert-k002": "catalog/K002/index",
     "gibert-k003": "catalog/K003/index",
