@@ -68,3 +68,9 @@ Reference & Project
       * :doc:`About This Edition <about/index>` — Scope, symbolic architecture, and repository layout
       * :doc:`Using This Edition <usage/index>` — CLI commands, test verification, and local build workflow
       * :doc:`Research Log <log/index>`, :doc:`Changelog <changelog>` & :doc:`Connect <connect>` — Development notes and community links
+
+.. toctree::
+   :maxdepth: 2
+   :hidden:
+
+   sources/index

@@ -524,6 +524,21 @@
         "person-phi-architect"
       ]
     },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/gibert/sources/",
+      "kicker": "GEOMETOR • gibert",
+      "description": "This codex organizes Catalogue of Triangle Cubics into exact, verifiable geometric constructions and structured scholarly entries.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/gibert/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
     "todos/index": {
       "id": "todos/index",
       "docname": "todos/index",
@@ -566,6 +581,7 @@
     "person-gibert": "people/gibert",
     "person-primary-author": "people/gibert",
     "persons": "people/index",
-    "person-phi-architect": "people/phi-architect"
+    "person-phi-architect": "people/phi-architect",
+    "sources": "sources/index"
   }
 }
