@@ -1,5 +1,5 @@
 :navigation: header
-:order: 5
+:order: 10
 :nav_title: People
 :description: Authors, curators, and cited figures for Bernard Gibert's Catalogue of Triangle Cubics.
 

@@ -248,6 +248,7 @@
       "emblem": "https://geometor.github.io/gibert/_static/medallion.svg",
       "image": "https://geometor.github.io/gibert/_static/svg/K001.svg",
       "image_alt": "Catalogue of Triangle Cubics",
+      "media_style": "vector",
       "facets": {
         "author": "Bernard Gibert",
         "year": "2000",
