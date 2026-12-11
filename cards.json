@@ -294,7 +294,8 @@
       "kicker": "GEOMETOR • gibert",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/gibert/_static/medallion.svg",
-      "image_alt": "Demo"
+      "image": "https://geometor.github.io/gibert/_static/svg/K002.svg",
+      "image_alt": "Demos"
     },
     "demos/index": {
       "id": "demos/index",
